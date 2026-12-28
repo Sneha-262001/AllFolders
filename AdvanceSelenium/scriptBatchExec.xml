@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="5" parallel="tests" name="Suite">
+<listeners>
+	<listener class-name="genenricLibraries.ListenerImplementationClass"></listener>
+</listeners>
+  <test thread-count="5" parallel="tests" name="Test">
+ <classes>
+  <class name="contacts_Module.CreateContactsWithMandatorytextFieldsTest"></class>
+  <class name="contacts_Module.CreateContactWithExistingOrganizationTest"></class>
+  <class name="document.EndToEndDocumentTest"></class>
+  <class name="leads.CreateLeadsTest"></class>
+  <class name="organization_Module.CreateOrgwithMandatoryFieldsTest"></class>
+  <class name="organization_Module.CreateOrgWithMandatorytextFieldsTestWithDropdownTest"></class>
+  <class name="products.CreateProductTest"></class>
+  <class name="serviceContracts.Service_contractTest"></class>
+  <class name="TaxEdit.EditTaxFromSettingsTest"></class>
+  <class name="troubleTcket.Handling_ticketTest"></class> 
+ </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

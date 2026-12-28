@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [AdvanceSelenium by packages]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="practice_Selenium(failed)">
+    <classes>
+      <class name="practice_Selenium.SoftAssertTest">
+        <methods>
+          <include name="m2"/>
+          <include name="m1"/>
+        </methods>
+      </class> <!-- practice_Selenium.SoftAssertTest -->
+    </classes>
+  </test> <!-- practice_Selenium(failed) -->
+</suite> <!-- Failed suite [AdvanceSelenium by packages] -->
