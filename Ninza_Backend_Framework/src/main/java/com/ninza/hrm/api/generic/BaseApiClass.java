@@ -26,6 +26,7 @@ public void configBs() {
 @AfterSuite
 public void configAS() {
 	//close connection
+	
 }
 
 
